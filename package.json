@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@google/clasp": "^3.4.1",
-    "@types/google-apps-script": "^2.0.16",
+    "@types/google-apps-script": "^2.0.18",
     "jest": "^30.5.2"
   },
   "jest": {
